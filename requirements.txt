@@ -1,0 +1,7 @@
+langgraph
+pydantic
+google-generativeai
+Pillow
+playwright
+sentence-transformers # Conceptual for LTM embeddings
+requests # Conceptual for captcha service integration
